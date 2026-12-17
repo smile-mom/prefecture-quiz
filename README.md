@@ -25,6 +25,11 @@ PythonのGUIライブラリであるTkinterと、画像処理ライブラリのP
 - 正解・不正解の判定
 - 解答結果の表示
 
+## イメージ画像
+![出題画面](screenshot1.png)
+![答えの画面](screenshot2.png)
+![結果画面](screenshot3.png)
+
 ## 工夫した点
 
 - Dictionary（辞書型）を使って都道府県名と画像を管理しました
